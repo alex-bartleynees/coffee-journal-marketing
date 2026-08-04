@@ -1,0 +1,41 @@
+---
+const APP_URL = "https://app.bloomjournal.coffee";
+---
+
+<div class="wrap">
+  <nav>
+    <a href="/" class="brand">
+      <div class="mark">b</div>
+      <div class="name">Bloom</div>
+    </a>
+
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <a href={APP_URL} class="btn btn-ghost nav-cta">Open app</a>
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox" />
+    <label for="nav-toggle" class="nav-toggle-btn" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </label>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#features" class="mobile-link">Features</a>
+      <a href="#pricing" class="mobile-link">Pricing</a>
+      <a href="#faq" class="mobile-link">FAQ</a>
+      <a href={APP_URL} class="btn btn-primary btn-block">Open app</a>
+    </div>
+  </nav>
+</div>
+
+<script>
+  const toggle = document.getElementById("nav-toggle") as HTMLInputElement | null;
+  const menu = document.getElementById("mobile-menu");
+  menu?.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      if (toggle) toggle.checked = false;
+    });
+  });
+</script>

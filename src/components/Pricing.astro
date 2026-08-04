@@ -1,0 +1,39 @@
+---
+const APP_URL = "https://app.bloomjournal.coffee";
+---
+
+<section class="section" id="pricing" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow"><span class="line"></span>Pricing</div>
+      <h2>Free to use. $5/mo if you want it everywhere.</h2>
+    </div>
+    <div class="pricing-grid">
+      <div class="plan free">
+        <div class="plan-name">Local</div>
+        <div class="plan-tag">Everything, on this device</div>
+        <div class="price">$0<span class="unit">/forever</span></div>
+        <ul>
+          <li><span class="check">✓</span>Unlimited beans, brews &amp; grinders</li>
+          <li><span class="check">✓</span>Tasting notes &amp; recipe tracking</li>
+          <li><span class="check">✓</span>Insights &amp; stats</li>
+          <li><span class="check">✓</span>Works fully offline</li>
+        </ul>
+        <a href={APP_URL} class="btn btn-ghost">Start journaling</a>
+      </div>
+      <div class="plan sync">
+        <div class="badge">Most popular</div>
+        <div class="plan-name">Sync</div>
+        <div class="plan-tag">Local, plus every device</div>
+        <div class="price">$5<span class="unit">/month</span></div>
+        <ul>
+          <li><span class="check">✓</span>Everything in Local</li>
+          <li><span class="check">✓</span>Sync across phone &amp; desktop</li>
+          <li><span class="check">✓</span>Automatic cloud backup</li>
+          <li><span class="check">✓</span>Cancel anytime</li>
+        </ul>
+        <a href={APP_URL} class="btn btn-primary">Add sync</a>
+      </div>
+    </div>
+  </div>
+</section>
