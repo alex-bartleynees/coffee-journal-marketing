@@ -1,5 +1,5 @@
 ---
-const APP_URL = "https://app.bloomjournal.coffee";
+const APP_URL = "https://app.coffeesjournal.com";
 ---
 
 <div class="wrap">
@@ -31,7 +31,9 @@ const APP_URL = "https://app.bloomjournal.coffee";
 </div>
 
 <script>
-  const toggle = document.getElementById("nav-toggle") as HTMLInputElement | null;
+  const toggle = document.getElementById(
+    "nav-toggle",
+  ) as HTMLInputElement | null;
   const menu = document.getElementById("mobile-menu");
   menu?.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", () => {
