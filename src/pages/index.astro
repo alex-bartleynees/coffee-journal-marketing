@@ -9,6 +9,18 @@ import Footer from "../components/Footer.astro";
 ---
 
 <Layout>
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    name: "Bloom Coffee Journal",
+    applicationCategory: "LifestyleApplication",
+    operatingSystem: "Web",
+    url: "https://coffeesjournal.com",
+    offers: [
+      { "@type": "Offer", name: "Bloom Local", price: "0", priceCurrency: "USD" },
+      { "@type": "Offer", name: "Bloom Sync", price: "5", priceCurrency: "USD" },
+    ],
+  })} />
   <Nav />
   <Hero />
   <Features />

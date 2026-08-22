@@ -259,6 +259,18 @@ footer .foot-links { display: flex; gap: 20px; flex-wrap: wrap; }
 footer a { color: var(--ink-4); }
 footer a:hover { color: var(--ink-2); }
 
+/* ── Legal pages ─────────────────── */
+.legal-page { min-height: calc(100vh - 110px); padding: 52px 0 72px; }
+.legal-wrap { max-width: 760px; }
+.legal-back { display: inline-block; margin-bottom: 48px; font-size: 13px; font-weight: 600; }
+.legal-page .eyebrow { margin-bottom: 10px; }
+.legal-page h1 { font-size: 40px; line-height: 1.1; }
+.legal-updated { margin: 10px 0 36px; color: var(--ink-4); font-size: 12px; }
+.legal-page h2 { margin: 34px 0 10px; font-size: 21px; }
+.legal-page p, .legal-page li { color: var(--ink-2); font-size: 14.5px; line-height: 1.7; }
+.legal-page ul { padding-left: 22px; }
+.legal-page li + li { margin-top: 8px; }
+
 /* ── Tablet / desktop ─────────────── */
 @media (min-width: 640px) {
   .hero h1 { font-size: 46px; }

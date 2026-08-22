@@ -1,0 +1,54 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Footer from "../components/Footer.astro";
+---
+
+<Layout
+  title="Privacy — Bloom Coffee Journal"
+  description="How Bloom handles local journal data, account information, synced records, photos, payments, and AI autofill."
+>
+  <main class="legal-page">
+    <div class="wrap legal-wrap">
+      <a class="legal-back" href="/">← Bloom Coffee Journal</a>
+      <p class="eyebrow">Privacy</p>
+      <h1>Privacy policy</h1>
+      <p class="legal-updated">Effective 22 August 2026</p>
+
+      <p>
+        Bloom is designed to work without an account. When you use the local journal, your beans,
+        brews, recipes, gear, tasting notes, and photos are stored on your device.
+      </p>
+
+      <h2>Information we process</h2>
+      <ul>
+        <li><strong>Local journal data:</strong> information you enter remains in your browser unless you enable Bloom Sync.</li>
+        <li><strong>Account and sync data:</strong> if you sign in, we process account identifiers and the journal records and photos needed to sync your devices and provide cloud backup.</li>
+        <li><strong>Payments:</strong> subscription checkout and billing are handled by Stripe. Bloom does not store your full payment-card details.</li>
+        <li><strong>AI autofill:</strong> when a member chooses autofill, the selected bean-bag image is sent for analysis. The suggested details are shown for review before you save them.</li>
+        <li><strong>Service data:</strong> our hosting and authentication services may process limited technical information needed for security, reliability, and operation.</li>
+      </ul>
+
+      <h2>How we use information</h2>
+      <p>
+        We use information only to provide the journal, authentication, subscriptions, sync,
+        backup, photo storage, AI autofill, security, and support; and to diagnose and improve the
+        service. We do not sell personal information.
+      </p>
+
+      <h2>Your choices</h2>
+      <p>
+        You can use Bloom locally without an account, choose whether to enable Sync or AI autofill,
+        edit or remove journal entries in the app, and cancel a subscription through account
+        management. Cancelling stops future Sync service but does not remove the journal already on
+        your device.
+      </p>
+
+      <h2>Changes</h2>
+      <p>
+        We may update this policy as Bloom changes. The effective date above will identify the
+        current version.
+      </p>
+    </div>
+  </main>
+  <Footer />
+</Layout>
